@@ -1,0 +1,13 @@
+.venv/
+.mplconfig/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+
+data/raw/*
+results/*
+notebooks/*
+!data/raw/.gitkeep
+!results/.gitkeep
+!notebooks/.gitkeep
