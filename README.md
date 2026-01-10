@@ -105,3 +105,5 @@ Core outputs (examples):
 │   └── raw/
 ├── results/
 └── notebooks/
+
+Folders kept in Git with `.gitkeep` are intentionally empty placeholders; place downloaded datasets in `data/raw/`, generated outputs in `results/`, and optional notebooks in `notebooks/`.
