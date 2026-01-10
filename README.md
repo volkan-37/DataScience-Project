@@ -11,6 +11,7 @@ Which structural features are most strongly associated with success, and how do 
 - Conda is not used; `environment.yml` is kept for reference but not required.
 
 ## Setup (pip)
+Note: the virtual environment is not included in this repo; create it locally before installing requirements.
 ```bash
 python -m venv .venv
 source .venv/bin/activate
